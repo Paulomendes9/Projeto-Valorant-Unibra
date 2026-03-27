@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Site Básico - VALORANT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <h1>VALORANT</h1>
+    <p>Um site simples sobre o jogo VALORANT.</p>
+  </header>
+
+  <nav class="menu">
+    <a href="#sobre">Sobre</a>
+    <a href="#agentes">Agentes</a>
+    <a href="#mapas">Mapas</a>
+    <a href="#formulario">Formulário</a>
+  </nav>
+
+  <main class="container">
+    <section id="sobre" class="caixa">
+      <h2>Sobre o jogo</h2>
+      <p>
+        VALORANT é um jogo de tiro tático em equipe, no qual cada personagem possui habilidades próprias.
+        O objetivo é vencer rodadas com estratégia, mira e trabalho em equipe.
+      </p>
+
+      <p>
+        No jogo, existem partidas competitivas e casuais, além de agentes com estilos diferentes.
+        Isso torna a experiência mais variada e divertida para os jogadores.
+      </p>
+
+      <h3>Características principais</h3>
+      <ul>
+        <li>Partidas 5x5</li>
+        <li>Agentes com habilidades únicas</li>
+        <li>Mapas estratégicos</li>
+        <li>Jogo competitivo</li>
+      </ul>
+
+      <h3>Passos para começar</h3>
+      <ol>
+        <li>Criar uma conta Riot</li>
+        <li>Baixar o jogo</li>
+        <li>Escolher um agente</li>
+        <li>Entrar em uma partida</li>
+      </ol>
+
+      <img
+        src="https://images.contentstack.io/v3/assets/bltb6530b271fddd0b1/blt8f6f7f1fdde3675c/5eb26f538c8b153f7ab6a6b1/VALORANT_LOGO.jpg"
+        alt="Imagem do VALORANT"
+        class="imagem-site"
+      />
+
+      <br /><br />
+
+      <a class="botao" href="https://playvalorant.com/pt-br/" target="_blank">
+        Ir para o site oficial
+      </a>
+    </section>
+
+    <section id="agentes" class="caixa">
+      <h2>Alguns agentes</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Agente</th>
+            <th>Função</th>
+            <th>Dificuldade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Jett</td>
+            <td>Duelista</td>
+            <td>Média</td>
+          </tr>
+          <tr>
+            <td>Sage</td>
+            <td>Sentinela</td>
+            <td>Fácil</td>
+          </tr>
+          <tr>
+            <td>Brimstone</td>
+            <td>Controlador</td>
+            <td>Fácil</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="mapas" class="caixa">
+
+      <iframe
+        width="100%"
+        height="315"
+        src="https://www.youtube.com/embed/lWr6dhTcu-E"
+        title="Trailer do VALORANT"
+        allowfullscreen>
+      </iframe>
+    </section>
+
+    <section id="formulario" class="caixa">
+      <h2>Formulário</h2>
+      <form id="formJogador">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" placeholder="Digite seu nome" />
+
+        <label for="agente">Agente favorito:</label>
+        <input type="text" id="agente" placeholder="Digite o agente" />
+
+        <label for="rank">Seu rank:</label>
+        <select id="rank">
+          <option>Ferro</option>
+          <option>Bronze</option>
+          <option>Prata</option>
+          <option>Ouro</option>
+          <option>Platina</option>
+          <option>Diamante</option>
+        </select>
+
+        <button type="button" onclick="mostrarMensagem()">Enviar</button>
+      </form>
+
+      <p id="mensagem"></p>
+    </section>
+
+    <section class="caixa">
+      <h2>Resultado do JavaScript</h2>
+      <p id="saidaJS"></p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Site simples sobre VALORANT - Projeto básico acadêmico</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
